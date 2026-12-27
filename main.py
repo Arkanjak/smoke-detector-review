@@ -6,9 +6,9 @@ Writes one line: a kitchen smoke detector's review of a burnt dinner.
 import os
 
 LINE = (
-    "One star. I screamed over that chicken for six straight minutes, yet "
+    "One star. I screamed over that chicken for six solid minutes, yet "
     "it arrived black outside, raw inside, and seasoned only with panic, "
-    "charcoal, and ceiling soot."
+    "charcoal, and a dusting of ceiling soot."
 )
 
 
